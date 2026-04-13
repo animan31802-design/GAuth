@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|d:\\manoj\\users\\manoj\\source\\repos\\gauth\\gauth\\platforms\\android\\webauthenticatorcallbackactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|solutionrelative:gauth\\platforms\\android\\webauthenticatorcallbackactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|d:\\manoj\\users\\manoj\\source\\repos\\gauth\\gauth\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|solutionrelative:gauth\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|d:\\manoj\\users\\manoj\\source\\repos\\gauth\\gauth\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|solutionrelative:gauth\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|d:\\manoj\\users\\manoj\\source\\repos\\gauth\\gauth\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A278EBE-0436-4741-A1C9-DF7DEF7BA233}|GAuth\\GAuth.csproj|solutionrelative:gauth\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebAuthenticatorCallbackActivity.cs",
+              "DocumentMoniker": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\Platforms\\Android\\WebAuthenticatorCallbackActivity.cs",
+              "RelativeDocumentMoniker": "GAuth\\Platforms\\Android\\WebAuthenticatorCallbackActivity.cs",
+              "ToolTip": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\Platforms\\Android\\WebAuthenticatorCallbackActivity.cs",
+              "RelativeToolTip": "GAuth\\Platforms\\Android\\WebAuthenticatorCallbackActivity.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T16:04:39.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "GAuth\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "GAuth\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAmwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-04-17T15:37:38.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "GAuth\\MainPage.xaml.cs",
+              "ToolTip": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\MainPage.xaml.cs",
+              "RelativeToolTip": "GAuth\\MainPage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAgwCEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T15:14:33.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "GAuth\\MauiProgram.cs",
+              "ToolTip": "D:\\Manoj\\Users\\Manoj\\Source\\repos\\GAuth\\GAuth\\MauiProgram.cs",
+              "RelativeToolTip": "GAuth\\MauiProgram.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAwwBoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T15:04:29.941Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
